@@ -1,0 +1,73 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# Machine Learning model files
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Dataset files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Large datasets
+Threat_data.csv
+CICIDS2017/CICIDS2017_DATASET.csv
+CICIDS2017/CICIDS2017_LABELED.csv
+CICIDS2017/CICIDS2017_BALANCED.parquet
+
+# Processed datasets
+CICIDS2017/preprocessed*.parquet

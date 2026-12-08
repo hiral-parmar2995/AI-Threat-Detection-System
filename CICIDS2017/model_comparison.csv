@@ -1,0 +1,6 @@
+Model,Accuracy,F1
+Random Forest,99.96,0.9996
+LightGBM,99.98,0.9998
+Isolation Forest,65.14,0.6512
+TabNet,98.03,0.9802
+Autoencoder,81.17,0.7863
